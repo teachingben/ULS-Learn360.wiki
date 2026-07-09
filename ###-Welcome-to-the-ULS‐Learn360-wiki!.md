@@ -1,6 +1,6 @@
 
 
-### Welcome to the ULS-Learn360 wiki! 
+
 
 Welcome to **ULS Learn 360**, the official Learning Management System (LMS) of the University of La Salette, Inc. Designed to support flexible, blended, hybrid, and online learning, ULS Learn 360 provides a centralized platform for delivering courses, managing learning resources, conducting assessments, facilitating collaboration, and monitoring student progress.
 
